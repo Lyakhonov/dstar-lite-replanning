@@ -1,0 +1,22 @@
+{
+  "rows": 12000,
+  "pairs": 6000,
+  "states": 3000,
+  "duplicates": 0,
+  "missing_rows": 0,
+  "bfs_validated_rows": 12000,
+  "matching_input_and_output": true,
+  "bootstrap": "percentile, resampling maps with replacement; paired map differences",
+  "resamples": 50000,
+  "seed": 20261130,
+  "low_median": 0.09489142383570706,
+  "low_ci": [
+    0.08744965362380619,
+    0.09848952855513463
+  ],
+  "delta_median": 6.834758748683321,
+  "delta_ci": [
+    6.678260611810229,
+    7.030573112593393
+  ]
+}

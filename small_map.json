@@ -1,0 +1,1 @@
+[{"batch": [], "bfs_cost": 4, "DStarLite": [10, 11, 12, 13, 14], "AStar": [10, 11, 12, 13, 14]}, {"batch": [12], "bfs_cost": null, "DStarLite": "no_path", "AStar": "no_path"}, {"batch": [12], "bfs_cost": 4, "DStarLite": [10, 11, 12, 13, 14], "AStar": [10, 11, 12, 13, 14]}]

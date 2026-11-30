@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="355" viewBox="0 0 850 355">
+<rect width="850" height="355" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#182735">
+<text x="205" y="28" text-anchor="middle" font-size="17">Медианное время ответа, мс</text>
+<line x1="60" y1="260.0" x2="350" y2="260.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="53" y="264.0" text-anchor="end" font-size="13">0</text>
+<line x1="60" y1="215.0" x2="350" y2="215.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="53" y="219.0" text-anchor="end" font-size="13">5</text>
+<line x1="60" y1="170.0" x2="350" y2="170.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="53" y="174.0" text-anchor="end" font-size="13">10</text>
+<line x1="60" y1="125.0" x2="350" y2="125.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="53" y="129.0" text-anchor="end" font-size="13">15</text>
+<line x1="60" y1="80.0" x2="350" y2="80.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="53" y="84.0" text-anchor="end" font-size="13">20</text>
+<text x="60.0" y="283" text-anchor="middle" font-size="13">0,1</text>
+<text x="132.5" y="283" text-anchor="middle" font-size="13">1</text>
+<text x="205.0" y="283" text-anchor="middle" font-size="13">5</text>
+<text x="277.5" y="283" text-anchor="middle" font-size="13">10</text>
+<text x="350.0" y="283" text-anchor="middle" font-size="13">30</text>
+<text x="205" y="313" text-anchor="middle" font-size="13">Доля переключённых клеток, %</text>
+<line x1="60.0" y1="258.0893" x2="132.5" y2="249.89165" stroke="#176695" stroke-width="2"/>
+<line x1="132.5" y1="249.89165" x2="205.0" y2="216.26585" stroke="#176695" stroke-width="2"/>
+<line x1="205.0" y1="216.26585" x2="277.5" y2="186.0722" stroke="#176695" stroke-width="2"/>
+<line x1="277.5" y1="186.0722" x2="350.0" y2="112.00174999999999" stroke="#176695" stroke-width="2"/>
+<circle cx="60.0" cy="258.0893" r="4" fill="#176695"/>
+<circle cx="132.5" cy="249.89165" r="4" fill="#176695"/>
+<circle cx="205.0" cy="216.26585" r="4" fill="#176695"/>
+<circle cx="277.5" cy="186.0722" r="4" fill="#176695"/>
+<circle cx="350.0" cy="112.00174999999999" r="4" fill="#176695"/>
+<line x1="105" y1="52" x2="125" y2="52" stroke="#176695" stroke-width="3"/>
+<text x="130" y="56" text-anchor="start" font-size="13">D* Lite</text>
+<line x1="60.0" y1="239.12" x2="132.5" y2="239.62715" stroke="#b94821" stroke-width="2"/>
+<line x1="132.5" y1="239.62715" x2="205.0" y2="239.81435" stroke="#b94821" stroke-width="2"/>
+<line x1="205.0" y1="239.81435" x2="277.5" y2="239.1488" stroke="#b94821" stroke-width="2"/>
+<line x1="277.5" y1="239.1488" x2="350.0" y2="238.07105" stroke="#b94821" stroke-width="2"/>
+<circle cx="60.0" cy="239.12" r="4" fill="#b94821"/>
+<circle cx="132.5" cy="239.62715" r="4" fill="#b94821"/>
+<circle cx="205.0" cy="239.81435" r="4" fill="#b94821"/>
+<circle cx="277.5" cy="239.1488" r="4" fill="#b94821"/>
+<circle cx="350.0" cy="238.07105" r="4" fill="#b94821"/>
+<line x1="210" y1="52" x2="230" y2="52" stroke="#b94821" stroke-width="3"/>
+<text x="235" y="56" text-anchor="start" font-size="13">A*</text>
+<text x="625" y="28" text-anchor="middle" font-size="17">Медиана отношений по картам</text>
+<line x1="480" y1="260.0" x2="770" y2="260.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="473" y="264.0" text-anchor="end" font-size="13">0</text>
+<line x1="480" y1="215.0" x2="770" y2="215.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="473" y="219.0" text-anchor="end" font-size="13">1.8</text>
+<line x1="480" y1="170.0" x2="770" y2="170.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="473" y="174.0" text-anchor="end" font-size="13">3.6</text>
+<line x1="480" y1="125.0" x2="770" y2="125.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="473" y="129.0" text-anchor="end" font-size="13">5.4</text>
+<line x1="480" y1="80.0" x2="770" y2="80.0" stroke="#d9dde0" stroke-width="1"/>
+<text x="473" y="84.0" text-anchor="end" font-size="13">7.2</text>
+<line x1="480" y1="235.0" x2="770" y2="235.0" stroke="#8a8174" stroke-width="1"/>
+<text x="778" y="239.0" text-anchor="start" font-size="13">1</text>
+<text x="480.0" y="283" text-anchor="middle" font-size="13">0,1</text>
+<text x="552.5" y="283" text-anchor="middle" font-size="13">1</text>
+<text x="625.0" y="283" text-anchor="middle" font-size="13">5</text>
+<text x="697.5" y="283" text-anchor="middle" font-size="13">10</text>
+<text x="770.0" y="283" text-anchor="middle" font-size="13">30</text>
+<text x="625" y="313" text-anchor="middle" font-size="13">Доля переключённых клеток, %</text>
+<line x1="480.0" y1="257.62771440410734" x2="552.5" y2="247.7697757168427" stroke="#365e43" stroke-width="2"/>
+<line x1="552.5" y1="247.7697757168427" x2="625.0" y2="204.5113251805108" stroke="#365e43" stroke-width="2"/>
+<line x1="625.0" y1="204.5113251805108" x2="697.5" y2="168.3006504857428" stroke="#365e43" stroke-width="2"/>
+<line x1="697.5" y1="168.3006504857428" x2="770.0" y2="86.61549626331274" stroke="#365e43" stroke-width="2"/>
+<circle cx="480.0" cy="257.62771440410734" r="4" fill="#365e43"/>
+<circle cx="552.5" cy="247.7697757168427" r="4" fill="#365e43"/>
+<circle cx="625.0" cy="204.5113251805108" r="4" fill="#365e43"/>
+<circle cx="697.5" cy="168.3006504857428" r="4" fill="#365e43"/>
+<circle cx="770.0" cy="86.61549626331274" r="4" fill="#365e43"/>
+<line x1="525" y1="52" x2="545" y2="52" stroke="#365e43" stroke-width="3"/>
+<text x="550" y="56" text-anchor="start" font-size="13">D* Lite / A*</text>
+</g></svg>
