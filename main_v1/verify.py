@@ -1,6 +1,7 @@
 """Check the archived run and print the figures used in the report."""
 import csv
 import json
+import math
 from collections import Counter, defaultdict
 from itertools import product
 from statistics import median
@@ -35,7 +36,10 @@ def check_inputs():
         assert signature not in signatures[seed, pct]
         signatures[seed, pct].add(signature)
         c, s = signature
-        assert c != s and radius(c) / radius(s) == pair["ratio"] <= 0.65
+        assert c != s
+        ratio = radius(c) / radius(s)
+        assert math.isclose(ratio, pair["ratio"], rel_tol=0.0, abs_tol=1e-12)
+        assert max(ratio, pair["ratio"]) <= 0.65
         for batch in (c, s):
             assert tuple(sorted(set(batch))) == batch and len(batch) == 100 * pct
             assert all(0 <= u < len(board) and u not in (grid.start, grid.goal) for u in batch)
